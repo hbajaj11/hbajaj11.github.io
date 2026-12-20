@@ -19,7 +19,8 @@
     header { background: #dfeee5; border-bottom: 1px solid #c8dcd1; }
     .wrap { width: min(100% - 36px, 760px); margin: auto; }
     header .wrap { padding: 40px 0 32px; }
-    .brand { color: #28624c; font-size: 0.9rem; font-weight: 700; }
+    .brand { display: flex; align-items: center; gap: 10px; color: #28624c; font-size: 1rem; font-weight: 700; }
+    .brand svg { display: block; width: 40px; height: 40px; flex: 0 0 40px; border-radius: 8px; }
     h1 { margin: 8px 0; font-size: 2rem; line-height: 1.2; }
     .updated { margin: 0; color: #4d6256; }
     main { padding: 32px 0 56px; }
@@ -30,7 +31,7 @@
     li + li { margin-top: 6px; }
     a { color: #205d49; text-underline-offset: 3px; }
     .summary { border-left: 4px solid #bd9d55; padding: 8px 0 8px 16px; margin-bottom: 34px; }
-    .contact-needed { color: #8b4d2e; font-weight: 700; }
+    .contact a { overflow-wrap: anywhere; }
     footer { border-top: 1px solid #d9e3dc; padding: 20px 0 32px; color: #52665a; font-size: 0.9rem; }
     @media (prefers-reduced-motion: no-preference) {
       a { transition: color 150ms ease; }
@@ -41,9 +42,27 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="brand">OdoLedger</div>
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="meter" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0" stop-color="#ed9161"/>
+              <stop offset="0.48" stop-color="#e0c792"/>
+              <stop offset="1" stop-color="#bad153"/>
+            </linearGradient>
+          </defs>
+          <rect width="1024" height="1024" fill="#35654e"/>
+          <path d="M 234 488 C 250 315 379 208 515 208 C 662 208 776 320 790 488 L 715 488 C 704 365 631 281 507 281 C 384 281 286 362 234 488 Z" fill="url(#meter)"/>
+          <path d="M 488 504 Q 470 484 490 462 L 642 326 Q 650 320 646 332 L 526 502 Q 510 519 488 504 Z" fill="#ffffff"/>
+          <rect x="294" y="621" width="52" height="52" rx="10" fill="#e0c792"/>
+          <rect x="384" y="630" width="346" height="34" rx="17" fill="#ffffff"/>
+          <rect x="294" y="717" width="52" height="52" rx="10" fill="#e0c792"/>
+          <rect x="384" y="726" width="270" height="34" rx="17" fill="#ffffff"/>
+        </svg>
+        <span>OdoLedger</span>
+      </div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective 13 December 2026</p>
+      <p class="updated">Last updated 20 December 2026</p>
     </div>
   </header>
   <main class="wrap">
@@ -52,6 +71,7 @@
     <section>
       <h2>What the app stores</h2>
       <p>Vehicle profiles, registration numbers, fuel and other expenses, odometer readings, reminders, settings, notes, and documents you add are stored in the app's local storage on your device. OdoLedger does not currently provide an account or automatic cloud sync for these records.</p>
+      <p>When you attach a document, you can choose a file or an image from your photo library. The selected file is copied into the app's local storage. OdoLedger does not send attached files or their contents to Firebase Analytics.</p>
       <p>If you use CSV export, backup, restore, or your device's share or save options, the files go to the destination you choose. A complete backup may contain your vehicle records and document files. You are responsible for protecting copies stored outside the app. Normal device backup services may also back up app data according to your device settings.</p>
     </section>
 
@@ -64,6 +84,7 @@
         <li>Summaries for completed vehicle-months, including a pseudonymous vehicle key, month, vehicle and fuel type, active or archived status, currency, fuel and non-fuel spend, observed distance, cumulative spend, cost per kilometre, mileage, and full-tank interval count where available. For an India car whose make and model exactly match the app's catalog, the summary also includes a catalog model ID. This ID can be mapped back to the make and model using the catalog; it is not anonymous. A change to an earlier record can cause a revised summary to be sent; removal can cause a deletion-state event. Enabling sharing may send summaries derived from records already on your device.</li>
         <li>Firebase's automatically collected analytics information, which may include app opens and sessions, app version, device model and operating system, approximate geography, and an app-instance identifier. Depending on platform and SDK configuration, device advertising or vendor identifiers may also be available to Firebase.</li>
       </ul>
+      <p>Vehicle summaries are checked when the app opens, after records are saved, or when you enable sharing. They are not sent on a scheduled background timer. Unchanged summaries are not resent. A deletion-state event marks a summary as deleted but does not erase previously collected events.</p>
       <p>OdoLedger's custom analytics events do not include your name, email address, registration number, raw odometer readings, free-text vehicle name, unlisted make or model text, variant, notes, receipt or document contents, or the complete expense records. The catalog ID identifies a listed make and model even though those names are not sent as text. A pseudonymous vehicle key is not the same as anonymous data: it allows summaries from the same vehicle to be associated over time.</p>
       <p>We use Analytics to understand app use, diagnose which workflows need improvement, and study aggregated vehicle running costs. We do not use this data to show advertising in OdoLedger or sell it to data brokers.</p>
     </section>
@@ -89,8 +110,8 @@
 
     <section>
       <h2>Changes and contact</h2>
-      <p>We may update this policy if OdoLedger's features or data practices change. The effective date above will be updated when we do.</p>
-      <p class="contact-needed">Privacy contact: [ADD CONTACT EMAIL BEFORE PUBLICATION]</p>
+      <p>We may update this policy if OdoLedger's features or data practices change. The date above will reflect the latest update.</p>
+      <p class="contact">Privacy contact: <a href="mailto:harvinderbajaj11@gmail.com">harvinderbajaj11@gmail.com</a></p>
     </section>
   </main>
   <footer><div class="wrap">OdoLedger privacy policy</div></footer>
