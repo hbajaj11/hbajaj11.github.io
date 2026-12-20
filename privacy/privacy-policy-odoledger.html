@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Privacy policy for OdoLedger, a vehicle expense tracking app.">
+  <title>Privacy Policy | OdoLedger</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      color: #24342e;
+      background: #f7f9f7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #dfeee5; border-bottom: 1px solid #c8dcd1; }
+    .wrap { width: min(100% - 36px, 760px); margin: auto; }
+    header .wrap { padding: 40px 0 32px; }
+    .brand { color: #28624c; font-size: 0.9rem; font-weight: 700; }
+    h1 { margin: 8px 0; font-size: 2rem; line-height: 1.2; }
+    .updated { margin: 0; color: #4d6256; }
+    main { padding: 32px 0 56px; }
+    section { margin: 0 0 32px; }
+    h2 { margin: 0 0 10px; font-size: 1.25rem; line-height: 1.3; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 22px; }
+    li + li { margin-top: 6px; }
+    a { color: #205d49; text-underline-offset: 3px; }
+    .summary { border-left: 4px solid #bd9d55; padding: 8px 0 8px 16px; margin-bottom: 34px; }
+    .contact-needed { color: #8b4d2e; font-weight: 700; }
+    footer { border-top: 1px solid #d9e3dc; padding: 20px 0 32px; color: #52665a; font-size: 0.9rem; }
+    @media (prefers-reduced-motion: no-preference) {
+      a { transition: color 150ms ease; }
+      a:hover { color: #a3772b; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">OdoLedger</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective 13 December 2026</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="summary">OdoLedger stores your vehicle records on your device. Firebase Analytics sharing is optional and can be turned off in Settings.</p>
+
+    <section>
+      <h2>What the app stores</h2>
+      <p>Vehicle profiles, registration numbers, fuel and other expenses, odometer readings, reminders, settings, notes, and documents you add are stored in the app's local storage on your device. OdoLedger does not currently provide an account or automatic cloud sync for these records.</p>
+      <p>If you use CSV export, backup, restore, or your device's share or save options, the files go to the destination you choose. A complete backup may contain your vehicle records and document files. You are responsible for protecting copies stored outside the app. Normal device backup services may also back up app data according to your device settings.</p>
+    </section>
+
+    <section>
+      <h2>Optional Firebase Analytics</h2>
+      <p>When you first set up the app, the <strong>Share app and vehicle insights</strong> switch is offered as on, but Analytics collection remains off until you continue with it enabled. You can turn sharing off at any time in <strong>Settings</strong>. When off, OdoLedger does not send its custom analytics events or vehicle summaries.</p>
+      <p>When sharing is on, OdoLedger sends Google Firebase Analytics:</p>
+      <ul>
+        <li>Feature-use events, such as viewing a tab, adding or editing a vehicle or expense, changing a setting, importing CSV, and creating or restoring a backup. Some events include a category, selected option, or imported row count.</li>
+        <li>Summaries for completed vehicle-months, including a pseudonymous vehicle key, month, vehicle and fuel type, active or archived status, currency, fuel and non-fuel spend, observed distance, cumulative spend, cost per kilometre, mileage, and full-tank interval count where available. For an India car whose make and model exactly match the app's catalog, the summary also includes a catalog model ID. This ID can be mapped back to the make and model using the catalog; it is not anonymous. A change to an earlier record can cause a revised summary to be sent; removal can cause a deletion-state event. Enabling sharing may send summaries derived from records already on your device.</li>
+        <li>Firebase's automatically collected analytics information, which may include app opens and sessions, app version, device model and operating system, approximate geography, and an app-instance identifier. Depending on platform and SDK configuration, device advertising or vendor identifiers may also be available to Firebase.</li>
+      </ul>
+      <p>OdoLedger's custom analytics events do not include your name, email address, registration number, raw odometer readings, free-text vehicle name, unlisted make or model text, variant, notes, receipt or document contents, or the complete expense records. The catalog ID identifies a listed make and model even though those names are not sent as text. A pseudonymous vehicle key is not the same as anonymous data: it allows summaries from the same vehicle to be associated over time.</p>
+      <p>We use Analytics to understand app use, diagnose which workflows need improvement, and study aggregated vehicle running costs. We do not use this data to show advertising in OdoLedger or sell it to data brokers.</p>
+    </section>
+
+    <section>
+      <h2>Who receives data</h2>
+      <p>Google provides Firebase Analytics and processes the analytics information described above when sharing is enabled. Google's handling of that information is described in its <a href="https://firebase.google.com/support/privacy/">Firebase privacy information</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. OdoLedger does not automatically upload your local vehicle records or document files to Firebase. Files you choose to export or share are handled by the destination you select.</p>
+    </section>
+
+    <section>
+      <h2>Your choices and deletion</h2>
+      <ul>
+        <li>Turn <strong>Share app and vehicle insights</strong> off in Settings to stop future Analytics collection from this app. Turning it off does not automatically erase data previously received by Google.</li>
+        <li>Edit or delete individual records in the app where those actions are available. You can export a backup before deleting the app. Uninstalling the app removes its local data from that device, subject to copies in device backups or files you exported.</li>
+        <li>For questions or requests concerning analytics data, contact us using the address below. Because the app has no user account, we may not always be able to associate previously collected analytics events with a particular person.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Retention and security</h2>
+      <p>Local records remain on your device until you edit or remove them, uninstall the app, or restore a backup. Firebase Analytics retention is controlled by the Google Analytics property settings and Google's applicable policies; aggregated reports may persist differently from individual events. We use the device's app storage and platform protections, but no storage or transmission method is completely secure.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>We may update this policy if OdoLedger's features or data practices change. The effective date above will be updated when we do.</p>
+      <p class="contact-needed">Privacy contact: [ADD CONTACT EMAIL BEFORE PUBLICATION]</p>
+    </section>
+  </main>
+  <footer><div class="wrap">OdoLedger privacy policy</div></footer>
+</body>
+</html>
