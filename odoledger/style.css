@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  color: #1e3028;
+  background: #fff;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body, figure { margin: 0; }
+a { color: #25583f; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid #9b622a; outline-offset: 3px; }
+.wrap { width: min(100% - 36px, 1100px); margin-inline: auto; }
+.top { border-bottom: 1px solid #dbe4dc; }
+.nav, .footer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-block: 13px; }
+.brand { display: inline-flex; gap: 8px; align-items: center; margin-right: auto; font-weight: 750; text-decoration: none; }
+.brand img { border-radius: 7px; }
+.hero { background: #eef3ed; }
+.hero img { display: block; width: min(100%, 1024px); height: auto; margin: auto; }
+.intro { padding-block: 36px; }
+.intro p { max-width: 65ch; margin-bottom: 0; }
+h2 { margin: 0 0 12px; font-size: 1.8rem; line-height: 1.2; }
+h3 { margin: 0 0 6px; font-size: 1.06rem; }
+.band { background: #f3f6f2; border-block: 1px solid #dbe4dc; }
+.section { padding-block: 38px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 14px; margin-top: 20px; }
+.features article { background: #fff; border: 1px solid #dbe4dc; border-radius: 8px; padding: 18px; }
+.features p { margin: 0; color: #43584b; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.section-heading h2 { margin: 0; }
+.controls { flex-shrink: 0; }
+button { cursor: pointer; background: #fff; color: #25583f; border: 1px solid #c8d7cd; border-radius: 8px; width: 42px; height: 42px; font-size: 1.2rem; }
+button:disabled { cursor: default; opacity: .45; }
+.gallery { display: grid; grid-auto-flow: column; grid-auto-columns: min(72%, 230px); gap: 16px; overflow-x: auto; padding: 4px 2px 12px; scroll-snap-type: x mandatory; }
+.gallery figure { scroll-snap-align: start; }
+.gallery img { display: block; width: 100%; aspect-ratio: 1206 / 2622; object-fit: contain; background: #f3f6f2; border: 1px solid #dbe4dc; border-radius: 8px; }
+figcaption { margin-top: 8px; font-weight: 600; }
+.footer { padding-block: 20px; }
+.footer span { margin-right: auto; font-weight: 750; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 460px) {
+  .nav { column-gap: 12px; font-size: .875rem; }
+  .brand { width: 100%; }
+  h2 { font-size: 1.5rem; }
+}
